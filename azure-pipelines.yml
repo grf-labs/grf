@@ -40,10 +40,8 @@ jobs:
       cmake -DCMAKE_CXX_FLAGS="/w /EHsc" .. # Disable warnings
     workingDirectory: core
     displayName: CMake
-  - task: VSBuild@1
-    inputs:
-      solution: 'core\build\*.sln'
-      configuration: 'release'
+  - script: cmake --build build --config Release
+    workingDirectory: core
     displayName: Build
   - script: build\Release\grf.exe
     workingDirectory: core
