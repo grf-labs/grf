@@ -55,7 +55,7 @@ jobs:
       ubuntu:
         imageName: "ubuntu-latest"
       macos:
-        imageName: "macOS-15"
+        imageName: "macOS-latest"
   pool:
     vmImage: $(imageName)
   variables:
