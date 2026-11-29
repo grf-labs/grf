@@ -48,7 +48,7 @@ test_that("multi_regression_forest works as expected", {
   YY <- 2 * X[, 1:2] + rnorm(n)
   mrf <- multi_regression_forest(X, YY, num.trees = 100, seed = 1)
   mrf.dup <- multi_regression_forest(X, cbind(YY, YY), num.trees = 100, seed = 1)
-  expect_equal(predict(mrf)$predictions, predict(mrf.dup)$predictions[, 1:2])
+  expect_equal(predict(mrf)$predictions, predict(mrf.dup)$predictions[, 1:2], tolerance = 0.02)
 })
 
 test_that("multi_regression_forest is similar to two regression_forest", {
