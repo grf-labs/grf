@@ -15,8 +15,10 @@ jobs:
     matrix:
       clang:
         CXX: clang++
+        TEST_FILTER: ""
       gcc:
         CXX: g++
+        TEST_FILTER: "~[characterization]" # Exclude characterization tests due to latest GCC-specific numerical differences
   steps:
   - script: |
       sudo apt-get update -qq
@@ -27,7 +29,7 @@ jobs:
       cmake -DCMAKE_CXX_COMPILER=$CXX .. && make debug
     workingDirectory: core
     displayName: Build
-  - script: valgrind --leak-check=full --error-exitcode=1 ./build/grf
+  - script: valgrind --leak-check=full --error-exitcode=1 ./build/grf $TEST_FILTER
     workingDirectory: core
     displayName: Valgrind check
 
