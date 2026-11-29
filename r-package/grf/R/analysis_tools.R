@@ -303,6 +303,7 @@ leaf_stats <- function(forest, samples) UseMethod("leaf_stats")
 #' @return NULL
 #'
 #' @method leaf_stats default
+#' @export
 #' @keywords internal
 leaf_stats.default <- function(forest, samples, ...) {
   return(NULL)
@@ -316,6 +317,7 @@ leaf_stats.default <- function(forest, samples, ...) {
 #' @return A named vector containing summary stats
 #'
 #' @method leaf_stats regression_forest
+#' @export
 #' @keywords internal
 leaf_stats.regression_forest <- function(forest, samples, ...) {
   leaf_stats <- c()
@@ -331,6 +333,7 @@ leaf_stats.regression_forest <- function(forest, samples, ...) {
 #' @return A named vector containing summary stats
 #'
 #' @method leaf_stats causal_forest
+#' @export
 #' @keywords internal
 leaf_stats.causal_forest <- function(forest, samples, ...) {
   leaf_stats <- c()
@@ -347,6 +350,7 @@ leaf_stats.causal_forest <- function(forest, samples, ...) {
 #' @return A named vector containing summary stats
 #'
 #' @method leaf_stats instrumental_forest
+#' @export
 #' @keywords internal
 leaf_stats.instrumental_forest <- function(forest, samples, ...) {
 

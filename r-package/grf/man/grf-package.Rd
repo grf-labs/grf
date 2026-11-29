@@ -118,6 +118,7 @@ Useful links:
 
 Authors:
 \itemize{
+  \item Erik Sverdrup \email{erik.sverdrup@monash.edu}
   \item Julie Tibshirani \email{jtibs@cs.stanford.edu}
   \item Susan Athey
   \item Stefan Wager

@@ -4,6 +4,10 @@ S3method(get_scores,causal_forest)
 S3method(get_scores,causal_survival_forest)
 S3method(get_scores,instrumental_forest)
 S3method(get_scores,multi_arm_causal_forest)
+S3method(leaf_stats,causal_forest)
+S3method(leaf_stats,default)
+S3method(leaf_stats,instrumental_forest)
+S3method(leaf_stats,regression_forest)
 S3method(plot,grf_tree)
 S3method(plot,rank_average_treatment_effect)
 S3method(predict,boosted_regression_forest)
@@ -52,18 +56,20 @@ export(test_calibration)
 export(variable_importance)
 importFrom(Matrix,Matrix)
 importFrom(Rcpp,evalCpp)
-importFrom(stats,coef)
-importFrom(stats,dbeta)
-importFrom(stats,lm)
-importFrom(stats,median)
-importFrom(stats,pnorm)
-importFrom(stats,predict)
-importFrom(stats,rbinom)
-importFrom(stats,rexp)
-importFrom(stats,rnorm)
-importFrom(stats,rpois)
-importFrom(stats,runif)
-importFrom(stats,sd)
-importFrom(stats,var)
-importFrom(stats,weighted.mean)
+importFrom(stats,
+  coef,
+  dbeta,
+  lm,
+  median,
+  pnorm,
+  predict,
+  rbinom,
+  rexp,
+  rnorm,
+  rpois,
+  runif,
+  sd,
+  var,
+  weighted.mean
+)
 useDynLib(grf)
