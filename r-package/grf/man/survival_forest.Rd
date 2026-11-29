@@ -94,7 +94,9 @@ Only relevant if `compute.oob.predictions` is TRUE. Default is "Kaplan-Meier".}
 
 \item{fast.logrank}{If TRUE, uses a fast approximate log-rank criterion that speeds up forest training without
 loss of accuracy. When enabled, there is no need to discretize, or constrain the event grid to improve speed.
-Predictions may differ slightly from the exact method. Default is FALSE for consistency with earlier versions.}
+Predictions may differ slightly from the exact method.
+For details, see Ishwaran and Kogalur (2007), and Sverdrup, Yang, and LeBlanc.
+Default is FALSE for consistency with earlier versions.}
 
 \item{num.threads}{Number of threads used in training. By default, the number of threads is set
 to the maximum hardware concurrency.}
@@ -156,10 +158,13 @@ Cui, Yifan, Michael R. Kosorok, Erik Sverdrup, Stefan Wager, and Ruoqing Zhu.
  "Estimating Heterogeneous Treatment Effects with Right-Censored Data via Causal Survival Forests."
  Journal of the Royal Statistical Society: Series B, 85(2), 2023.
 
+Ishwaran, Hemant and Udaya B. Kogalur.
+  "Random Survival Forests for R." R News, 7(2), 25–31, 2007.
+
 Ishwaran, Hemant, Udaya B. Kogalur, Eugene H. Blackstone, and Michael S. Lauer.
   "Random survival forests." The Annals of Applied Statistics 2.3 (2008): 841-860.
 
 Sverdrup, Erik, James Yang, and Michael LeBlanc.
  "Efficient Log-Rank Updates for Random Survival Forests."
- arXiv preprint arXiv:2510.03665, 2025.
+ Journal of Computational and Graphical Statistics, forthcoming.
 }
