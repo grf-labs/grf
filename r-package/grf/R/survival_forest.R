@@ -52,7 +52,9 @@
 #' @param compute.oob.predictions Whether OOB predictions on training set should be precomputed. Default is TRUE.
 #' @param fast.logrank If TRUE, uses a fast approximate log-rank criterion that speeds up forest training without
 #'  loss of accuracy. When enabled, there is no need to discretize, or constrain the event grid to improve speed.
-#'  Predictions may differ slightly from the exact method. Default is FALSE for consistency with earlier versions.
+#'  Predictions may differ slightly from the exact method.
+#'  For details, see Ishwaran and Kogalur (2007), and Sverdrup, Yang, and LeBlanc.
+#'  Default is FALSE for consistency with earlier versions.
 #' @param num.threads Number of threads used in training. By default, the number of threads is set
 #'                    to the maximum hardware concurrency.
 #' @param seed The seed of the C++ random number generator.
