@@ -104,7 +104,7 @@
 #'  (\href{https://arxiv.org/abs/2312.02482}{arXiv:2312.02482}).
 #' @references Sverdrup, Erik, James Yang, and Michael LeBlanc.
 #'  "Efficient Log-Rank Updates for Random Survival Forests."
-#'  arXiv preprint arXiv:2510.03665, 2025.
+#'  Journal of Computational and Graphical Statistics, forthcoming.
 #'
 #' @examples
 #' \donttest{

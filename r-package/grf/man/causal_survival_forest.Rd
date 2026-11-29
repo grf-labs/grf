@@ -219,5 +219,5 @@ Sverdrup, Erik, and Stefan Wager.
 
 Sverdrup, Erik, James Yang, and Michael LeBlanc.
  "Efficient Log-Rank Updates for Random Survival Forests."
- arXiv preprint arXiv:2510.03665, 2025.
+ Journal of Computational and Graphical Statistics, forthcoming.
 }

@@ -156,10 +156,13 @@ Cui, Yifan, Michael R. Kosorok, Erik Sverdrup, Stefan Wager, and Ruoqing Zhu.
  "Estimating Heterogeneous Treatment Effects with Right-Censored Data via Causal Survival Forests."
  Journal of the Royal Statistical Society: Series B, 85(2), 2023.
 
+Ishwaran, Hemant and Udaya B. Kogalur.
+  "Random Survival Forests for R." R News, 7(2), 25–31, 2007.
+
 Ishwaran, Hemant, Udaya B. Kogalur, Eugene H. Blackstone, and Michael S. Lauer.
   "Random survival forests." The Annals of Applied Statistics 2.3 (2008): 841-860.
 
 Sverdrup, Erik, James Yang, and Michael LeBlanc.
  "Efficient Log-Rank Updates for Random Survival Forests."
- arXiv preprint arXiv:2510.03665, 2025.
+ Journal of Computational and Graphical Statistics, forthcoming.
 }

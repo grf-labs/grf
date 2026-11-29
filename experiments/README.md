@@ -57,8 +57,10 @@ Erik Sverdrup, Maria Petukhova, and Stefan Wager.
 <a href="https://arxiv.org/abs/2409.01578">arxiv</a>]
 
 Erik Sverdrup, James Yang, and Michael LeBlanc.
-<b>Efficient Log-Rank Updates for Random Survival Forests.</b> 2025.
-[<a href="https://arxiv.org/abs/2510.03665">arxiv</a>]
+<b>Efficient Log-Rank Updates for Random Survival Forests.</b>
+<i>Journal of Computational and Graphical Statistics</i>, forthcoming.
+[<a href="https://doi.org/10.1080/10618600.2026.2709001">paper</a>,
+<a href="https://arxiv.org/abs/2510.03665">arxiv</a>]
 
 Stefan Wager and Susan Athey.
 <b>Estimation and Inference of Heterogeneous Treatment Effects using Random Forests.</b>
