@@ -303,7 +303,7 @@ forest <- ll_regression_forest(X, Y)
 # Select covariates
 lasso.mod <- cv.glmnet(X, Y, alpha = 1)
 lasso.coef <- predict(lasso.mod, type = "nonzero")
-selected <- lasso.coef[,1]
+selected <- lasso.coef[[1]]
 selected
 
 # Predict with all covariates
@@ -337,7 +337,7 @@ truth <- mu(ticks)
 # Select covariates
 lasso.mod <- cv.glmnet(X, Y, alpha = 1)
 lasso.coef <- predict(lasso.mod, type = "nonzero")
-selected <- lasso.coef[,1]
+selected <- lasso.coef[[1]]
 selected
 
 ll.forest <- ll_regression_forest(X, Y, enable.ll.split = TRUE)
@@ -458,7 +458,7 @@ time.train.ll <- (proc.time() - ptm)[[3]]
 ptm <- proc.time()
 lasso.mod <- cv.glmnet(X, Y, alpha = 1)
 lasso.coef <- predict(lasso.mod, type = "nonzero")
-selected <- lasso.coef[,1]
+selected <- lasso.coef[[1]]
 selected
 time.lasso <- (proc.time() - ptm)[[3]]
 
