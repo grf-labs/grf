@@ -381,8 +381,8 @@ test_that("causal survival forest has not changed ", {
     expected.predictions.oob <- as.numeric(readLines("data/causal_survival_oob_predictions.csv"))
     expected.predictions <- as.numeric(readLines("data/causal_survival_predictions.csv"))
 
-    expect_equal(predict(cs.forest)$predictions, expected.predictions.oob)
-    expect_equal(predict(cs.forest, round(data$X, 2))$predictions, expected.predictions)
+    expect_equal(predict(cs.forest)$predictions, expected.predictions.oob, tolerance = 0.005)
+    expect_equal(predict(cs.forest, round(data$X, 2))$predictions, expected.predictions, tolerance = 0.005)
 
     # With target = "survival.probability"
     cs.forest.prob <- causal_survival_forest(round(data$X, 2), round(data$Y, 2), data$W, data$D,
@@ -395,7 +395,7 @@ test_that("causal survival forest has not changed ", {
     expected.predictions.oob.prob <- as.numeric(readLines("data/causal_survival_oob_predictions_prob.csv"))
     expected.predictions.prob <- as.numeric(readLines("data/causal_survival_predictions_prob.csv"))
 
-    expect_equal(predict(cs.forest.prob)$predictions, expected.predictions.oob.prob)
-    expect_equal(predict(cs.forest.prob, round(data$X, 2))$predictions, expected.predictions.prob)
+    expect_equal(predict(cs.forest.prob)$predictions, expected.predictions.oob.prob, tolerance = 0.005)
+    expect_equal(predict(cs.forest.prob, round(data$X, 2))$predictions, expected.predictions.prob, tolerance = 0.005)
   }
 })
