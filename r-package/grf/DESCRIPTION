@@ -29,7 +29,6 @@ Imports:
     methods,
     Rcpp (>= 0.12.15),
     sandwich (>= 2.4-0)
-RoxygenNote: 7.3.3
 Suggests:
     DiagrammeR,
     MASS,
@@ -44,3 +43,4 @@ URL: https://github.com/grf-labs/grf
 Encoding: UTF-8
 VignetteBuilder: knitr
 LazyData: true
+Config/roxygen2/version: 8.1.1
